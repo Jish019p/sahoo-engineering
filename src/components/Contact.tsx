@@ -33,7 +33,7 @@ const Contact: React.FC = () => {
   return (
     <section id="contact" className="contact">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header" data-aos="fade-down">
           <span className="breadcrumb">Home / Contact Us</span>
           <h2>Contact Us</h2>
           <p className="section-subtitle">Get In Touch</p>
@@ -41,21 +41,21 @@ const Contact: React.FC = () => {
         </div>
         <div className="contact-content">
           <div className="contact-info">
-            <div className="info-card">
+            <div className="info-card" data-aos="fade-right" data-aos-delay="0">
               <div className="info-icon">
                 <i className="fas fa-map-marker-alt"></i>
               </div>
               <h3>Location</h3>
               <p>Gandakipur, Gopiakuda, Kujanga, Jagatsinghpur</p>
             </div>
-            <div className="info-card">
+            <div className="info-card" data-aos="fade-right" data-aos-delay="100">
               <div className="info-icon">
                 <i className="fas fa-phone"></i>
               </div>
               <h3>Phone</h3>
               <p>+91-9337670266</p>
             </div>
-            <div className="info-card">
+            <div className="info-card" data-aos="fade-right" data-aos-delay="200">
               <div className="info-icon">
                 <i className="fas fa-envelope"></i>
               </div>
@@ -63,7 +63,7 @@ const Contact: React.FC = () => {
               <p>info@sahooengineering.com</p>
             </div>
           </div>
-          <div className="contact-form">
+          <div className="contact-form" data-aos="fade-left">
             <form onSubmit={handleSubmit}>
               <div className="form-group">
                 <input

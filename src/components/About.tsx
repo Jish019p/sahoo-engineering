@@ -60,14 +60,14 @@ const About: React.FC = () => {
   return (
     <section id="about" className="about">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header" data-aos="fade-down">
           <span className="breadcrumb">Home / About Us</span>
           <h2>About Us</h2>
           <p className="section-subtitle">Welcome to Sahoo Engineering</p>
           <h3 className="section-title">Your Trusted Civil Engineering Partner</h3>
         </div>
         <div className="about-content">
-          <div className="about-image">
+          <div className="about-image" data-aos="fade-right">
             <img
               src="/img/main.png"
               alt="About Sahoo Engineering - Construction Site"
@@ -77,7 +77,7 @@ const About: React.FC = () => {
               }}
             />
           </div>
-          <div className="about-text">
+          <div className="about-text" data-aos="fade-left">
             <h3>18 Years Experience</h3>
             <p>
               Sahoo Engineering is a leading civil construction company specializing in
@@ -104,7 +104,12 @@ const About: React.FC = () => {
         </div>
         <div className="stats" ref={statsRef}>
           {stats.map((stat, index) => (
-            <div key={stat.id} className="stat-card">
+            <div
+              key={stat.id}
+              className="stat-card"
+              data-aos="zoom-in"
+              data-aos-delay={index * 100}
+            >
               <div className="stat-icon">
                 <i className={`fas ${stat.icon}`}></i>
               </div>

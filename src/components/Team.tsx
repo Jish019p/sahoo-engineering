@@ -5,15 +5,20 @@ const Team: React.FC = () => {
   return (
     <section id="team" className="team">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header" data-aos="fade-down">
           <span className="breadcrumb">Home / Our Team</span>
           <h2>Our Team</h2>
           <h3 className="section-title">For Your Dream Project</h3>
           <p className="section-subtitle">Meet Our Professionals</p>
         </div>
         <div className="team-grid">
-          {teamMembers.map((member) => (
-            <div key={member.id} className="team-card">
+          {teamMembers.map((member, index) => (
+            <div
+              key={member.id}
+              className="team-card"
+              data-aos="flip-left"
+              data-aos-delay={index * 100}
+            >
               <div className="team-image">
                 <img
                   src={member.image}

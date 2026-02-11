@@ -26,8 +26,14 @@ const Features: React.FC = () => {
     <section className="features">
       <div className="container">
         <div className="features-grid">
-          {features.map((feature) => (
-            <div key={feature.id} className="feature-card">
+          {features.map((feature, index) => (
+            <div
+              key={feature.id}
+              className="feature-card"
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
+              data-aos-duration="800"
+            >
               <div className="feature-icon">
                 <i className={`fas ${feature.icon}`}></i>
               </div>
