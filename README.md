@@ -1,46 +1,109 @@
-# Getting Started with Create React App
+# Sahoo Engineering - React + TypeScript Version
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, professional engineering services website built with React, TypeScript, and responsive design.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- ⚛️ **React 18** with Hooks
+- 📘 **TypeScript** for type safety
+- 🎨 **Responsive Design** - Mobile, tablet, and desktop
+- 🔄 **Smooth Scrolling** with react-scroll
+- 🎬 **Animated Components** - Intersection Observer API
+- 📊 **Counter Animations** for statistics
+- 🎠 **Hero Carousel** with auto-rotation
+- 📱 **Mobile Menu** with hamburger navigation
+- ♿ **Accessible** with ARIA labels
+- 🎯 **SEO Optimized** with meta tags
+- 🔧 **Easy to Customize** with TypeScript interfaces
 
-### `npm start`
+## 📁 Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```
+sahoo-engineering-react/
+├── public/
+│   ├── img/                    # Image assets
+│   ├── index.html              # HTML template
+│   └── manifest.json
+├── src/
+│   ├── components/             # React components
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── Features.tsx
+│   │   ├── About.tsx
+│   │   ├── Services.tsx
+│   │   ├── Team.tsx
+│   │   ├── Clients.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Footer.tsx
+│   │   └── ScrollToTop.tsx
+│   ├── data/
+│   │   └── mockData.ts         # Data configuration
+│   ├── types/
+│   │   └── index.ts            # TypeScript interfaces
+│   ├── App.tsx                 # Main component
+│   ├── App.css                 # Styles
+│   └── index.tsx               # Entry point
+├── package.json
+└── tsconfig.json
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🛠️ Technologies
 
-### `npm test`
+- **React 18** - UI library
+- **TypeScript 4** - Type safety
+- **React Scroll** - Smooth scrolling
+- **Font Awesome 6** - Icons
+- **CSS3** - Modern styling
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📦 Quick Start
 
-### `npm run build`
+```bash
+# Install dependencies
+npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Start development server
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Visit [http://localhost:3000](http://localhost:3000)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🎯 Available Scripts
 
-### `npm run eject`
+- `npm start` - Run development server
+- `npm run build` - Build for production
+- `npm test` - Run tests
+- `npm run eject` - Eject from CRA
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🎨 Customization
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Update Content
+Edit `src/data/mockData.ts` for services, team, clients, etc.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Change Colors
+Edit CSS variables in `src/App.css`
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Add Images
+Place images in `public/img/` folder
 
-## Learn More
+## 🚀 Deployment
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+# Build
+npm run build
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# Deploy to Netlify
+netlify deploy --prod
+
+# Deploy to Vercel
+vercel --prod
+```
+
+## 📞 Support
+
+- **Email**: info@sahooengineering.com
+- **Phone**: +91-9337670266
+
+---
+
+**Version**: 2.0.0 (React + TypeScript)  
+Built with React ⚛️ + TypeScript 📘 + ❤️
