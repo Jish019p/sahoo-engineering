@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-scroll';
 import { stats } from '../data/mockData';
-import { Stat } from '../types';
 
 const About: React.FC = () => {
   const [animatedStats, setAnimatedStats] = useState<number[]>(stats.map(() => 0));
@@ -21,13 +20,14 @@ const About: React.FC = () => {
       { threshold: 0.5 }
     );
 
-    if (statsRef.current) {
-      observer.observe(statsRef.current);
+    const currentRef = statsRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (statsRef.current) {
-        observer.unobserve(statsRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, [hasAnimated]);

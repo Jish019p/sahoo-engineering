@@ -29,19 +29,19 @@ const Footer: React.FC = () => {
               </p>
             </div>
             <div className="social-links">
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-facebook-f"></i>
               </a>
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-twitter"></i>
               </a>
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-linkedin-in"></i>
               </a>
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-instagram"></i>
               </a>
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-youtube"></i>
               </a>
             </div>
@@ -129,11 +129,11 @@ const Footer: React.FC = () => {
         <div className="footer-bottom">
           <p>&copy; 2026 Sahoo Engineering. All Rights Reserved.</p>
           <div className="footer-links">
-            <a href="#">Terms of use</a>
-            <a href="#">Privacy policy</a>
-            <a href="#">Cookies</a>
-            <a href="#">Help</a>
-            <a href="#">FAQ</a>
+            <a href="/terms">Terms of use</a>
+            <a href="/privacy">Privacy policy</a>
+            <a href="/cookies">Cookies</a>
+            <a href="/help">Help</a>
+            <a href="/faq">FAQ</a>
           </div>
         </div>
       </div>
