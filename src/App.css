@@ -1042,3 +1042,291 @@ ul {
         text-align: center;
     }
 }
+
+/* ========================================
+   ADVANCED ANIMATIONS & EFFECTS
+   ======================================== */
+
+/* Floating Animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Glow Animation */
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(33, 150, 243, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(33, 150, 243, 0.8), 0 0 60px rgba(78, 205, 196, 0.6);
+    }
+}
+
+/* Shimmer Animation */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/* Gradient Flow */
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Apply floating animation to feature icons */
+.feature-icon {
+    animation: float 3s ease-in-out infinite;
+}
+
+.feature-card:nth-child(2) .feature-icon {
+    animation-delay: 0.5s;
+}
+
+.feature-card:nth-child(3) .feature-icon {
+    animation-delay: 1s;
+}
+
+/* Glow effect on buttons */
+.btn-primary {
+    animation: glow 2s ease-in-out infinite;
+    background-size: 200% 200%;
+}
+
+/* Shimmer effect on service cards */
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    transition: 0.5s;
+}
+
+.service-card:hover::before {
+    left: 100%;
+}
+
+/* Stat cards pulse on hover */
+.stat-card:hover {
+    animation: pulse 0.6s ease-in-out;
+}
+
+/* Team card 3D hover effect */
+.team-card {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.team-card:hover {
+    transform: rotateY(5deg) rotateX(5deg) scale(1.05);
+}
+
+/* Client card ripple effect */
+.client-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.client-card::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(33, 150, 243, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.client-card:hover::after {
+    width: 500px;
+    height: 500px;
+}
+
+/* Gradient animated background for hero section */
+.hero {
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        45deg,
+        rgba(33, 150, 243, 0.1),
+        rgba(78, 205, 196, 0.1),
+        rgba(255, 107, 107, 0.1)
+    );
+    background-size: 400% 400%;
+    animation: gradientFlow 15s ease infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.slide-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Parallax scroll effect */
+.parallax-section {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Smooth color transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Icon hover effects */
+.feature-icon i,
+.stat-icon i,
+.info-icon i {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.feature-card:hover .feature-icon i,
+.stat-card:hover .stat-icon i,
+.info-card:hover .info-icon i {
+    transform: scale(1.2) rotate(10deg);
+}
+
+/* Service rate badge animation */
+.service-rate {
+    position: relative;
+    overflow: hidden;
+}
+
+.service-rate::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+    animation: shimmer 3s infinite;
+}
+
+/* Loading animation for images */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+img {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Navbar scroll effect */
+.navbar.scrolled {
+    padding: 10px 0;
+    box-shadow: 0 4px 20px rgba(26, 35, 50, 0.15);
+}
+
+/* Text gradient effect */
+.section-title {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Particle effect on contact form focus */
+.form-group input:focus,
+.form-group textarea:focus {
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+    animation: pulse 0.6s ease-out;
+}
+
+/* Enhanced shadow on scroll */
+.service-card,
+.team-card,
+.client-card,
+.feature-card {
+    will-change: transform;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Scroll indicator animation */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.scroll-indicator {
+    animation: bounce 2s infinite;
+}
+
+/* Performance optimizations */
+.feature-card,
+.service-card,
+.team-card,
+.client-card,
+.stat-card {
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}
+

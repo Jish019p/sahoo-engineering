@@ -5,15 +5,20 @@ const Clients: React.FC = () => {
   return (
     <section id="clients" className="clients">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header" data-aos="fade-down">
           <span className="breadcrumb">Home / Our Clients</span>
           <h2>Our Clients</h2>
           <h3 className="section-title">Trusted by Industry Leaders</h3>
           <p className="section-subtitle">Our Valued Partners</p>
         </div>
         <div className="clients-grid">
-          {clients.map((client) => (
-            <div key={client.id} className="client-card">
+          {clients.map((client, index) => (
+            <div
+              key={client.id}
+              className="client-card"
+              data-aos="zoom-in"
+              data-aos-delay={index * 100}
+            >
               <div className="client-image">
                 <img
                   src={client.image}
